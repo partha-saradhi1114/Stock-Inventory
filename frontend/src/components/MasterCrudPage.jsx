@@ -178,7 +178,7 @@ export default function MasterCrudPage({
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#16422b] text-white text-sm font-medium hover:bg-[#113522]"
           >
             <Plus className="w-4 h-4" />
-            Add {title.slice(0, -1)}
+            Add {title.endsWith('ies') ? `${title.slice(0, -3)}y` : title.slice(0, -1)}
           </button>
         </div>
       </div>
