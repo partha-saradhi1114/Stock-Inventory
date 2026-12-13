@@ -62,14 +62,3 @@ connectDB(process.env.MONGODB_URI)
     console.error('Failed to start server:', err.message);
     process.exit(1);
   });
-
-  const cors = require("cors");
-
-app.use(cors({
-    origin: [
-        "https://stockinventory-mu.vercel.app"
-    ],
-    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-    credentials: true
-}));
